@@ -1,0 +1,284 @@
+:root {
+ --fundo: #f6efe6;
+ --fundo-secao: #fffaf3;
+ --borda: #dcc9b2;
+ --destaque: #7b4a2b;
+ --destaque-escuro: #5c3720;
+ --destaque-suave: #f0e0cd;
+ --texto: #2e1f14;
+ --texto-suave: #7a6552;
+ --raio: 8px;
+}
+* {
+ box-sizing: border-box;
+}
+
+body {
+ margin: 0;
+ font-family: system-ui, sans-serif;
+ line-height: 1.6;
+ background: var(--fundo);
+ color: var(--texto);
+}
+
+.conteudo {
+ max-width: 960px;
+ margin: 0 auto;
+ padding: 0 1rem;
+}
+
+.cabecalho {
+ background: var(--fundo-secao);
+ border-bottom: 1px solid var(--borda);
+ padding: 1rem 0;
+}
+
+.cabecalho .conteudo {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 0.5rem;
+}
+
+.logo {
+ display: flex;
+ align-items: center;
+ gap: 0.6rem;
+ margin: 0;
+ font-size: 1.5rem;
+ color: var(--destaque);
+}
+
+.logo img {
+ width: 44px;
+ height: 44px;
+}
+
+/* "Café" leve e "Aroma" em destaque */
+.logo span {
+ font-weight: 300;
+ letter-spacing: 0.08em;
+ text-transform: uppercase;
+ font-size: 1.2rem;
+}
+
+.logo strong {
+ font-weight: 800;
+}
+
+.menu a {
+ margin-left: 1rem;
+ color: var(--texto);
+ text-decoration: none;
+ font-weight: 600;
+}
+
+.menu a:hover {
+ color: var(--destaque);
+}
+
+/* Página atual no menu */
+.menu a.ativo {
+ color: var(--destaque);
+ border-bottom: 2px solid var(--destaque);
+}
+
+.destaque {
+ /* camada escura por cima da foto para o texto ficar legível */
+ background:
+ linear-gradient(rgba(46, 31, 20, 0.65), rgba(46, 31, 20, 0.65)),
+ url("imagens/destaque.jpg") center / cover;
+ color: #ffffff;
+ text-align: center;
+ padding: 6rem 0;
+}
+
+.destaque h2 {
+ margin: 0 0 0.5rem;
+ font-size: 2.2rem;
+}
+
+.destaque p {
+ margin: 0 0 1.5rem;
+ font-size: 1.1rem;
+}
+
+/* Botão */
+.botao {
+ display: inline-block;
+ padding: 0.7rem 1.5rem;
+ background: #ffffff;
+ color: var(--destaque);
+ border: none;
+ border-radius: var(--raio);
+ font-size: 1rem;
+ font-weight: 600;
+ text-decoration: none;
+ cursor: pointer;
+}
+
+.botao:hover {
+ background: var(--destaque-suave);
+}
+
+.secao {
+ background: var(--fundo-secao);
+ border: 1px solid var(--borda);
+ border-radius: var(--raio);
+ padding: 1.5rem;
+ margin: 2rem 0;
+}
+.secao h2 {
+ margin-top: 0;
+ color: var(--destaque);
+}
+/* Sobre: foto ao lado do texto */
+.sobre {
+ display: flex;
+ gap: 1.5rem;
+ align-items: center;
+ flex-wrap: wrap;
+}
+.sobre img {
+ flex: 1;
+ min-width: 240px;
+ max-width: 100%;
+ border-radius: var(--raio);
+}
+.sobre p {
+ flex: 1;
+ min-width: 240px;
+ margin: 0;
+}
+.botao-escuro {
+ background: var(--destaque);
+ color: #ffffff;
+}
+.botao-escuro:hover {
+ background: var(--destaque-escuro);
+}
+
+.numeros {
+ display: flex;
+ flex-wrap: wrap;
+ background: var(--destaque);
+ color: #ffffff;
+ border-radius: var(--raio);
+ text-align: center;
+ padding: 1.5rem 0.5rem;
+ margin: 2rem 0;
+}
+.numeros div {
+ flex: 1; min-width: 140px;
+ padding: 0.5rem;
+}
+.numeros strong {
+ display: block;
+ font-size: 1.8rem;
+}
+
+.cartoes {
+display: flex;
+ gap: 1rem;
+ flex-wrap: wrap;
+}
+.cartao {
+ display: flex;
+ flex-direction: column;
+ flex: 1;
+ min-width: 200px;
+ background: var(--destaque-suave);
+ border-radius: var(--raio);
+ padding: 1rem;
+}
+.cartao img {
+ display: block;
+ width: 100%;
+ height: 160px;
+ object-fit: cover;
+ border-radius: var(--raio);
+ margin-bottom: 0.75rem;
+}
+.cartao h3 {
+ margin-top: 0;
+}
+.cartao p {
+ margin-bottom: 0;
+ color: var(--texto-suave);
+}
+.chamada {
+ text-align: center;
+ margin-bottom: 0;
+}
+.cartao .nota {
+ align-self: flex-start;
+ margin-bottom: 0.5rem;
+ padding: 0.15rem 0.6rem;
+ background: var(--destaque);
+color: #ffffff;
+ border-radius: 999px;
+ font-size: 0.8rem;
+ font-weight: 700;
+}
+/* Autor do depoimento */
+.cartao .autor {
+ /* margin-top: auto empurra o nome para o fim do cartão */
+ margin: auto 0 0;
+ padding-top: 0.75rem;
+ font-size: 0.95rem;
+ font-weight: 700;
+ color: var(--destaque);
+}
+
+.formulario label {
+ display: block;
+ margin: 1rem 0 0.25rem;
+ font-weight: 600;
+}
+.formulario input,
+.formulario select,
+.formulario textarea {
+ width: 100%;
+ padding: 0.6rem;
+ border: 1px solid var(--borda);
+ border-radius: var(--raio);
+ font-family: inherit;
+ font-size: 1rem;
+}
+.formulario .botao {
+ margin-top: 1rem;
+ background: var(--destaque);
+ color: #ffffff;
+}
+.formulario .botao:hover {
+ background: var(--destaque-escuro);
+}
+.titulo-formulario {
+ margin: 0;
+}
+.depoimentos {
+ display: flex;
+ gap: 1.5rem;
+ align-items: flex-start;
+ flex-wrap: wrap;
+}
+.cartoes.coluna {
+ flex: 1;
+ min-width: 260px;
+ flex-direction: column;
+}
+.caixa-formulario {
+ flex: 1;
+ min-width: 260px;
+}
+
+.rodape {
+ background: var(--texto);
+ color: #ffffff;
+ text-align: center;
+ padding: 1.5rem 0;
+}
+.rodape p {
+ margin: 0;
+}

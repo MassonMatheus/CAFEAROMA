@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a6139"/>
+      <stop offset="1" stop-color="#4a2c18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- quadrado arredondado -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#fundo)"/>
+
+  <!-- grão de café inclinado -->
+  <g transform="rotate(-35 32 32)">
+    <ellipse cx="32" cy="32" rx="12" ry="18" fill="#f6efe6"/>
+    <!-- linha central do grão -->
+    <path d="M32 15 C24 24, 40 40, 32 49" fill="none" stroke="#7b4a2b" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

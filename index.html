@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Aroma - Inicio</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="cabecaljho">
+        <div class="conteudo">
+            <h1 class="logo">
+                <img src="imagens/logo.svg" alt="Logo do Cafe Aroma">
+                <span>Café <strong>Aroma</strong></span>
+            </h1>
+            <nav class="menu">
+                <a href="index.html" class="ativo">Inicio</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+    <section class="destaque">
+            <div class="conteudo">
+            <h2>O melhor café da cidade</h2>
+            <p>Grãos selecionados, torra artesanal e um ambiente feito para você
+            relaxar.</p>
+            <a href="contato.html" class="botao">Faça sua reserva</a>
+            </div>
+        </section>
+    <main class="conteudo">
+        <section class="secao">
+            <h2>Bem-vindo ao Café Aroma</h2>
+            <div class="sobre">
+                <img src="imagens/sobre.jpg" alt="Grãos de café torrados">
+                <div>
+                    <p>
+                        Aqui cada xícara conta uma história. Escolhemos os grãos com cuidado,
+                        fazemos a torra aos poucos e servimos tudo na hora, para que você
+                        sinta o aroma desde a porta.
+                    </p>
+                    <p>
+                    Venha tomar um café com a gente, trabalhar com calma ou encontrar
+                    quem você gosta.
+                    </p>
+                    <a href="sobre.html" class="botao botao-escuro">Conheça nossa história</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="numeros">
+        <div>
+            <strong>10 anos</strong>
+            <span>de tradição</span>
+        </div>
+        <div>
+            <strong>25+</strong>
+            <span>opções no cardápio</span>
+        </div>
+        <div>
+            <strong>5 mil</strong>
+            <span>clientes por mês</span>
+        </div>
+        <div>
+            <strong>100%</strong>
+            <span>grãos selecionados</span>
+        </div>
+    </section>
+    <section class="secao">
+        <h2>O que você encontra aqui</h2>
+        <div class="cartoes">
+            <article class="cartao">
+                <img src="imagens/cafes.jpg" alt="Café com desenho na espuma">
+                <h3>Cafés</h3>
+                <p>Expresso, cappuccino, mocha e café coado na hora.</p>
+            </article>
+            <article class="cartao">
+                <img src="imagens/salgados.jpg" alt="Croissants em um prato">
+                <h3>Salgados</h3>
+                <p>Pão de queijo, croissants e sanduíches quentinhos.</p>
+            </article>
+            <article class="cartao">
+                <img src="imagens/doces.jpg" alt="Fatia de bolo com calda de chocolate">
+                <h3>Doces</h3>
+                <p>Bolos caseiros, tortas e brownies para acompanhar.</p>
+            </article>
+        </div>
+        <p class="chamada"><a href="cardapio.html" class="botao botao-escuro">Ver
+        cardápio completo</a></p>
+    </section>
+    <section class="secao">
+        <h2>O que dizem nossos clientes</h2>
+        <div class="depoimentos">
+            <!-- Lado esquerdo: mensagens -->
+            <div class="cartoes coluna">
+                <article class="cartao">
+                    <span class="nota">Nota: 5/5</span>
+                    <p>"O melhor cappuccino que já tomei. O ambiente é super
+                    aconchegante."</p>
+                    <span class="autor">Mariana S.</span>
+                </article>
+                <article class="cartao">
+                    <span class="nota">Nota: 5/5</span>
+                    <p>"Os croissants saem quentinhos e o atendimento é excelente."</p>
+                    <span class="autor">Carlos E.</span>
+                </article>
+                <article class="cartao">
+                    <span class="nota">Nota: 4/5</span>
+                    <p>"Meu lugar favorito para trabalhar à tarde e comer um bolo
+                    caseiro."</p>
+                     <span class="autor">Fernanda L.</span>
+                 </article>                 
+            </div>
+            <div class="caixa-formulario">
+                <h3 class="titulo-formulario">Deixe o seu depoimento</h3>
+                <form class="formulario">
+                    <label for="nome-depoimento">Nome</label>
+                    <input type="text" id="nome-depoimento" name="nome" placeholder="Seu nome">
+                    <label for="nota-depoimento">Nota</label>
+                    <select id="nota-depoimento" name="nota">
+                        <option value="5">5 - Excelente</option>
+                        <option value="4">4 - Muito bom</option>
+                        <option value="3">3 - Bom</option>
+                        <option value="2">2 - Regular</option>
+                        <option value="1">1 - Ruim</option>
+                    </select>
+                    <label for="mensagem-depoimento">Mensagem</label>
+                    <textarea id="mensagem-depoimento" name="mensagem" rows="4"
+                    placeholder="Conte como foi a sua experiência"></textarea>
+                    <button type="submit" class="botao">Enviar depoimento</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="rodape">
+        <p>&copy; 2026 Café Aroma. Aberto todos os dias, das 7h às 19h.</p>
+    </footer>
+
+    
+</body>
+</html>
