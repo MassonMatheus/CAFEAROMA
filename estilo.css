@@ -282,3 +282,64 @@ color: #ffffff;
 .rodape p {
  margin: 0;
 }
+.titulo-pagina {
+ background: var(--destaque);
+ color: #ffffff;
+ text-align: center;
+ padding: 2.5rem 0;
+}
+.titulo-pagina h2 {
+ margin: 0 0 0.25rem;
+ font-size: 2rem;
+}
+.titulo-pagina p {
+ margin: 0;
+}
+.item-cardapio {
+ display: flex;
+ gap: 1.5rem;
+ align-items: center;
+ flex-wrap: wrap;
+}
+.item-cardapio img {
+ flex: 1;
+ min-width: 240px;
+ max-width: 100%;
+ height: 200px;
+ object-fit: cover;
+ border-radius: var(--raio);
+}
+.lista-precos {
+ flex: 1;
+ min-width: 240px;
+ margin: 0;
+ padding: 0;
+ list-style: none;
+}
+.lista-precos li {
+ display: flex;
+ justify-content: space-between;
+ padding: 0.6rem 0;
+ border-bottom: 1px dashed var(--borda);
+}
+.lista-precos li span:last-child {
+ font-weight: 700;
+ color: var(--destaque);
+}
+.item-cardapio.invertido {
+ flex-direction: row-reverse;
+}
+.cartao .preco {
+ margin-top: auto;
+ padding-top: 0.75rem;
+ font-size: 1.2rem;
+ font-weight: 700;
+color: var(--destaque);
+}
+.mapa {
+ display: block;
+ width: 100%;
+ height: 350px;
+ border: 0;
+ border-radius: var(--raio);
+}
