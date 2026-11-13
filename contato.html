@@ -7,12 +7,13 @@
         <link rel="stylesheet" href="estilo.css">
     </head>
     <body>
-        <header>
-            <div>
+        <header class="cabecalho">
+            <div class="conteudo">
                 <h1>
                     <img src="imagens/logo.svg" alt="Logo do Café Aroma">
                     <span>Café <strong>Aroma</strong></span>
                 </h1>
+                <buttom type="buttom" class="botao-menu" id="botao-menu" aria-expanded="false"> Menu </buttom>
                 <nav class="menu">
                     <a href="index.html">Início</a>
                     <a href="sobre.html">Sobre</a>
@@ -30,16 +31,16 @@
         <main class="conteudo">
             <section class="secao">
                 <h2>Fale conosco</h2>
-                <form class="formulario">
+                <form class="formulario" id="formulario-contato">
                     <label for="nome">Nome</label>
                     <input type="text" id="nome" name="nome" placeholder="Seu nome">
                     <label for="email">E-mail</label>
                     <input type="email" id="email" name="email"
                     placeholder="voce@exemplo.com">
                     <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte o dia,
-                    o horário e quantas pessoas"></textarea>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte o dia, o horário e quantas pessoas"></textarea>
                     <button type="submit" class="botao">Enviar</button>
+                    <p class="aviso" id="aviso-contato" aria-live="polite"></p>
                 </form>
             </section>
             <section class="secao">
@@ -52,8 +53,7 @@
             <section class="secao">
                 <h2>Mapa</h2>
                 <iframe class="mapa"
-                    src="https://maps.google.com/maps?
-                    q=Rua+Silva+Jardim,+360,+Prainha,+Florian%C3%B3polis,+SC&output=embed"
+                    src="https://maps.google.com/maps?q=Rua+Silva+Jardim,+360,+Prainha,+Florian%C3%B3polis,+SC&output=embed"
                     title="Mapa com a localização do Café Aroma"
                     loading="lazy"
                     allowfullscreen>
@@ -61,8 +61,12 @@
             </section>
         </main>
         <footer class="rodape">
-            <p>&copy; 2026 Café Aroma. Aberto todos os dias, das 7h às 19h.</p>
+            <p>&copy; <span id="ano-atual">2026</span> Café Aroma. Aberto todos os dias, das 7h às 19h.</p>
+            <p class="status-loja" id="status-loja"></p>
         </footer>
         
+        <script src="script.js"></script>
+        <p class="status-loja" id="status-loja"></p>
+
     </body>
 </html>

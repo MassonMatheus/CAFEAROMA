@@ -13,6 +13,7 @@
                 <img src="imagens/logo.svg" alt="Logo do Café Aroma">
                 <span>Café <strong>Aroma</strong></span>
                 </h1>
+                <buttom type="buttom" class="botao-menu" id="botao-menu" aria-expanded="false"> Menu </buttom>
                 <nav class="menu">
                 <a href="index.html">Início</a>
                 <a href="sobre.html" class="ativo">Sobre</a>
@@ -60,7 +61,12 @@
             
         </main>
         <footer class="rodape">
-            <p>&copy; 2026 Café Aroma. Aberto todos os dias, das 7h às 19h.</p>
+            <p>&copy; <span id="ano-atual">2026</span> Café Aroma. Aberto todos os dias, das 7h às 19h.</p>
+            <p class="status-loja" id="status-loja"></p>
         </footer>
+
+        <script src="script.js"></script>
+        <p class="status-loja" id="status-loja"></p>
+        
     </body>
 </html>
