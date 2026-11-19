@@ -29,6 +29,13 @@
             </div>
         </section>
         <main class="conteudo">
+            <section class="secao formulario">
+                <h2>Buscar no cardápio</h2>
+                <label for="busca-cardapio">Nome do item</label>
+                <input type="search" id="busca-cardapio" placeholder="Ex.: cappuccino, brownie, chá">
+                <p class="aviso" id="aviso-busca" aria-live="polite"></p>
+            </section>
+
             <section class="secao">
                 <h2>Café da manhã</h2>
                 <div class="item-cardapio">
@@ -134,7 +141,17 @@
                     </article>
                 </div>
             </section>
+            <section class="secao" id="pedido">
+                <h2>Seu Pedido</h2>
+                <ul class="lista-pedido" id="lista-pedido"></ul>
+                <p class="total-pedido"><span>Total</span><span id="total-pedido">R$0,00    
+                    </span></p>
+                <button type="button" class="botao botao-escuro" id="botao-limpar-pedido">
+                    Limpar Pedido</button>
+            </section>
         </main>
+        <!-- Resumo do pedido, fixo no canto da tela -->
+        <a href="#pedido" class="resumo-pedido escondido" id="resumo-pedido"></a>
         <!-- Rodapé -->
         <footer class="rodape">
             <p>&copy; <span id="ano-atual">2026</span> Café Aroma. Aberto todos os dias, das 7h às 19h.</p>

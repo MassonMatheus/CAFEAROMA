@@ -70,7 +70,7 @@
     </section>
     <section class="secao">
         <h2>O que você encontra aqui</h2>
-        <div class="cartoes">
+        <div class="cartoes" >
             <article class="cartao">
                 <img src="imagens/cafes.jpg" alt="Café com desenho na espuma">
                 <h3>Cafés</h3>
@@ -94,7 +94,7 @@
         <h2>O que dizem nossos clientes</h2>
         <div class="depoimentos">
             <!-- Lado esquerdo: mensagens -->
-            <div class="cartoes coluna">
+            <div class="cartoes coluna" id="lista-depoimentos">
                 <article class="cartao">
                     <span class="nota">Nota: 5/5</span>
                     <p>"O melhor cappuccino que já tomei. O ambiente é super
@@ -115,7 +115,7 @@
             </div>
             <div class="caixa-formulario">
                 <h3 class="titulo-formulario">Deixe o seu depoimento</h3>
-                <form class="formulario">
+                <form class="formulario" id="formulario-depoimento">
                     <label for="nome-depoimento">Nome</label>
                     <input type="text" id="nome-depoimento" name="nome" placeholder="Seu nome">
                     <label for="nota-depoimento">Nota</label>
@@ -130,6 +130,9 @@
                     <textarea id="mensagem-depoimento" name="mensagem" rows="4"
                     placeholder="Conte como foi a sua experiência"></textarea>
                     <button type="submit" class="botao">Enviar depoimento</button>
+
+                    <p class="aviso" id="aviso-depoimento" aria-live="polite"></p>
+
                 </form>
             </div>
         </div>
